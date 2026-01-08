@@ -1,7 +1,7 @@
 # Affordable Housing and Price Determinants in Nigeria
 
 ## Overview
-This project analyzes housing price determinants in Nigeria using descriptive statistics,
+This research analyzes housing price determinants in Nigeria using descriptive statistics,
 correlation analysis, and multiple linear regression. The study focuses on how structural
 housing characteristics influence property prices.
 
@@ -14,7 +14,7 @@ The dataset contains information on house prices and structural features such as
 - Location (state)
 - House type
 
-Source: Private housing listings compiled for academic analysis.
+Source: The dataset was collected from Kaggle.com
 
 ## Tools and Libraries
 - R Statistical Software
@@ -48,3 +48,4 @@ Source: Private housing listings compiled for academic analysis.
 Elu Odibe Olawale  
 B.Sc. Statistics  
 Data Analyst & Researcher
+
